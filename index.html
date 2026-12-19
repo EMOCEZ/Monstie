@@ -132,6 +132,65 @@
   .card ul li:last-child {
     padding-bottom: 0;
   }
+
+    /* ---- Easter egg card ---- */
+  .egg-item {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 6px 0;
+  }
+
+  .egg-item::before {
+    content: "•";
+    color: #e58e2b;
+    font-weight: bold;
+    font-size: 16px;
+    margin-right: 2px;
+  }
+
+  .egg-label {
+    font-size: 14px;
+    color: #3b2e22;
+    white-space: nowrap;
+  }
+
+  .egg-name {
+    display: inline;
+    font-size: 14px;
+    color: #3b2e22;
+    filter: blur(4px);
+    transition: filter 0.5s ease;
+    user-select: none;
+  }
+
+  .egg-name.revealed {
+    filter: blur(0);
+    user-select: text;
+  }
+
+  .reveal-btn {
+    font-family: inherit;
+    font-size: 12px;
+    color: #a8580e;
+    background: #fff6ec;
+    border: 1px solid #c98f4a;
+    border-radius: 20px;
+    padding: 3px 10px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s, border-color 0.2s;
+  }
+
+  .reveal-btn:hover {
+    background: #f0e0cc;
+    color: #7a3f08;
+  }
+
+  .reveal-btn:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
 </style>
 </head>
 <body>
@@ -146,16 +205,39 @@
     <div class="card">
       <h2>News!</h2>
       <ul>
+        <li>12.25.2026: Merry Christmas! Christmas update and Easter egg</li>
         <li>1.03: Raiders, Evokers, Vindicators, and Witches!</li>
         <li>1.02: Bogged, Stray, and (Zombie) Villagers!</li>
         <li>1.01: cat girl ender(wo)man!</li>
       </ul>
     </div>
 
-   <div class="card">
+    <div class="card">
       <h2>Next?</h2>
       <ul>
         <li>Guess</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Easter egg(s)</h2>
+      <ul>
+        <li>Perform these actions, and some entities will take on new skins/models!</li>
+        <li class="egg-item">
+          <span class="egg-label">Name a Zombie:</span>
+          <span class="egg-name" id="egg-zombie">chris</span>
+          <button class="reveal-btn" data-target="egg-zombie">Show answer</button>
+        </li>
+        <li class="egg-item">
+          <span class="egg-label">Name a Skeleton:</span>
+          <span class="egg-name" id="egg-skeleton">emocez_not_emo</span>
+          <button class="reveal-btn" data-target="egg-skeleton">Show answer</button>
+        </li>
+        <li class="egg-item">
+          <span class="egg-label">Name a Creeper:</span>
+          <span class="egg-name" id="egg-creeper">december</span>
+          <button class="reveal-btn" data-target="egg-creeper">Show answer</button>
+        </li>
       </ul>
     </div>
 
@@ -168,5 +250,17 @@
 
     <p class="small">© EMOCEZ · All rights reserved except as explicitly granted.</p>
   </div>
+
+  <script>
+    document.querySelectorAll('.reveal-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var target = document.getElementById(btn.dataset.target);
+        if (!target) return;
+        target.classList.add('revealed');
+        btn.disabled = true;
+        btn.textContent = 'Revealed';
+      });
+    });
+  </script>
 </body>
 </html>
