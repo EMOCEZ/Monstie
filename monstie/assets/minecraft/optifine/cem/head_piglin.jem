@@ -1,0 +1,39 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"texture": "piglin.png",
+	"models": [
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -24, 0],
+			"boxes": [
+				{"coordinates": [-5, 24, -3, 10, 8, 7], "textureOffset": [1, 1]},
+				{"coordinates": [-5, 28, -4, 10, 4, 1], "textureOffset": [7, 7]},
+				{"coordinates": [4, 24, -4, 1, 4, 1], "textureOffset": [6, 11]},
+				{"coordinates": [-5, 24, -4, 1, 4, 1], "textureOffset": [17, 11]},
+				{"coordinates": [3, 27, -4, 1, 1, 1], "textureOffset": [6, 11]},
+				{"coordinates": [-4, 27, -4, 1, 1, 1], "textureOffset": [17, 11]}
+			]
+		},
+		{
+			"part": "right_ear",
+			"id": "right_ear",
+			"invertAxis": "xy",
+			"translate": [-4.5, -30, 0],
+			"boxes": [
+				{"coordinates": [4.5, 25, -2, 1, 5, 4], "textureOffset": [39, 6]}
+			]
+		},
+		{
+			"part": "left_ear",
+			"id": "left_ear",
+			"invertAxis": "xy",
+			"translate": [4.5, -30, 0],
+			"boxes": [
+				{"coordinates": [-5.5, 25, -2, 1, 5, 4], "textureOffset": [51, 6]}
+			]
+		}
+	]
+}

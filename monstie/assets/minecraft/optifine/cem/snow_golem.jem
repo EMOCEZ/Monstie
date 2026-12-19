@@ -1,0 +1,63 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [64, 64],
+	"texture": "snow_golem.png",
+	"models": [
+		{
+			"part": "body_bottom",
+			"id": "body_bottom",
+			"invertAxis": "xy",
+			"translate": [0, 0, 0],
+			"boxes": [
+				{"coordinates": [-6, 0, -6, 12, 12, 12], "textureOffset": [0, 36], "sizeAdd": -0.5}
+			]
+		},
+		{
+			"part": "right_hand",
+			"id": "right_hand",
+			"invertAxis": "xy",
+			"translate": [-5, -18, 1],
+			"boxes": [
+				{"coordinates": [-6, 16, -2, 14, 3, 4], "textureOffset": [24, 1], "sizeAdd": -0.5}
+			]
+		},
+		{
+			"part": "left_hand",
+			"id": "left_hand",
+			"invertAxis": "xy",
+			"translate": [5, -18, 1],
+			"boxes": [
+				{"coordinates": [-16, 16, -2, 14, 3, 4], "textureOffset": [24, 1], "sizeAdd": -0.5}
+			]
+		},
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -20, 0],
+			"boxes": [
+				{"coordinates": [-4, 20, -4, 8, 8, 8], "textureOffset": [0, 0], "sizeAdd": -0.5}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -11, 0],
+			"boxes": [
+				{"coordinates": [-5, 11, -5, 10, 10, 10], "textureOffset": [0, 16], "sizeAdd": -0.5}
+			],
+			"submodels": [
+				{
+					"id": "chest",
+					"invertAxis": "xy",
+					"translate": [-1, 17, -5],
+					"rotate": [37.5, 0, 0],
+					"boxes": [
+						{"coordinates": [-4, -2.22001, -2, 10, 6, 6], "textureOffset": [4, 20], "sizeAdd": -0.5}
+					]
+				}
+			]
+		}
+	]
+}
